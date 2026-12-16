@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/train_test.csv
+data/validation.csv
+Freight_Rate_ML_Assessment.pdf
+README_CHALLENGE.md
